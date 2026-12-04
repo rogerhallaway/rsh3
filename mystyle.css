@@ -1,0 +1,69 @@
+body {
+	font-size: 1em;
+	line-height: 1.5em;
+	margin: 2em auto;
+	max-width: 35em;
+	background-color: black;
+	color: white;
+	font-family: Times New Roman;
+}
+
+.banner {
+	text-align: center;
+}
+
+.smallcaps {
+	font-variant: small-caps;
+}
+
+h2 {
+  margin-top: 0em;
+  margin-bottom: 0em;
+  margin-left: 0;
+  margin-right: 0;
+	}
+
+h3 {
+	text-align: center;
+}
+
+table {
+	margin: 0px;
+}
+
+.note {
+	font-style: italic;
+}
+
+td.right, th.right {
+	text-align: right;
+}
+
+a {
+	color: #0000FF
+}
+
+sup, sub {
+  line-height: 0;
+}
+
+hr {
+  border-top: 1px solid #FFFFFF;
+}
+
+p {
+  margin-top: 0em;
+  margin-bottom: 0em;
+  margin-left: 0;
+  margin-right: 0;
+  text-align: justify;}
+
+p + p {
+	text-indent: 1.5em;
+}
+
+img{
+    width:100%;
+display: block;
+  margin-inline: auto;
+}
